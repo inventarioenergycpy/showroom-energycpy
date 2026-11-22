@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energy CPY — Showroom Oficial de Inversiones Estratégicas 2026</title>
+    <meta name="description" content="Plataforma ejecutiva de inversión en Energía Solar, Pesca Industrial en Patagonia, Infraestructura Energética, Minería, Hotelería y Estrategias REIT en Argentina 2026.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Energy CPY — Showroom de Inversiones Estratégicas">
+    <meta property="og:description" content="Proyectos de inversión llave en mano con co-financiamiento y retorno dolarizado en Argentina.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand-logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" stroke="url(#logo_grad)" stroke-width="2.5" fill="rgba(18,26,43,0.8)"/>
+                    <path d="M22 6L11 22H20L18 34L29 18H20L22 6Z" fill="url(#bolt_grad)" filter="drop-shadow(0px 0px 6px rgba(245, 208, 97, 0.8))"/>
+                    <defs>
+                        <linearGradient id="logo_grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#38bdf8"/>
+                            <stop offset="0.5" stop-color="#e2b714"/>
+                            <stop offset="1" stop-color="#34d399"/>
+                        </linearGradient>
+                        <linearGradient id="bolt_grad" x1="11" y1="6" x2="29" y2="34" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#fff5c0"/>
+                            <stop offset="0.5" stop-color="#f5d061"/>
+                            <stop offset="1" stop-color="#e2b714"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div class="brand-text">
+                    <span class="brand-title">ENERGY <span class="accent">CPY</span></span>
+                    <span class="brand-sub" data-i18n="brand_sub">INVESTMENT SHOWROOM</span>
+                </div>
+            </a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio"><i class="fa-solid fa-house"></i> <span data-i18n="nav_home">Inicio</span></a>
+                <a href="#proyectos"><i class="fa-solid fa-chart-pie"></i> <span data-i18n="nav_projects">Proyectos</span></a>
+                <a href="#metricas"><i class="fa-solid fa-sliders"></i> <span data-i18n="nav_metrics">Indicadores</span></a>
+                <a href="#ecosistema"><i class="fa-solid fa-shield-halved"></i> <span data-i18n="nav_guarantees">Garantías</span></a>
+                <a href="#contacto" class="btn btn-outline-gold"><i class="fa-solid fa-user-check"></i> <span data-i18n="nav_contact">Contacto Oficial</span></a>
+            </nav>
+
+            <div class="nav-right-cluster">
+                <!-- Language Selector (ES 🇦🇷 / EN 🇺🇸) -->
+                <div class="lang-switcher-box" title="Seleccionar Idioma / Select Language">
+                    <button type="button" class="lang-pill-btn active" id="langBtnEs">
+                        <span class="flag-emoji">🇦🇷</span> ES
+                    </button>
+                    <button type="button" class="lang-pill-btn" id="langBtnEn">
+                        <span class="flag-emoji">🇺🇸</span> EN
+                    </button>
+                </div>
+
+                <!-- Consultant Admin Trigger Button -->
+                <button type="button" class="btn-nav-admin" onclick="openAdminAuthModal()" title="Acceso Consultores (Javier Diaz / Daniel Gonzalez)">
+                    <i class="fa-solid fa-lock"></i> <span data-i18n="nav_admin">Gestión</span>
+                </button>
+
+                <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Abrir Menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-glow glow-1"></div>
+        <div class="hero-glow glow-2"></div>
+        
+        <div class="container hero-content">
+            <div class="hero-badge" data-i18n="hero_badge">
+                <span class="badge-dot"></span> 🏛️ Plataforma Oficial de Inversiones — Argentina 2026
+            </div>
+            
+            <h1 class="hero-title">
+                <span data-i18n="hero_title_1">Oportunidades Estratégicas de</span> <span class="text-gradient" data-i18n="hero_title_2">Alto Rendimiento</span>
+            </h1>
+            
+            <p class="hero-subtitle" data-i18n="hero_desc">
+                Estructuración de capital y proyectos llave en mano en <strong>Energía Solar Fotovoltaica</strong>, 
+                <strong>Pesca Industrial de Gran Escala en Patagonia</strong>, <strong>Servicios Energéticos en Salta</strong> y <strong>Estrategias REIT Dolarizadas</strong>.
+            </p>
+            
+            <div class="hero-cta-group">
+                <a href="#proyectos" class="btn btn-primary-gold">
+                    <i class="fa-solid fa-rocket"></i> <span data-i18n="hero_btn_explore">Explorar Oportunidades</span>
+                </a>
+                <a href="#contacto" class="btn btn-glass">
+                    <i class="fa-solid fa-paper-plane"></i> <span data-i18n="hero_btn_contact">Contactar a Dirección</span>
+                </a>
+            </div>
+
+            <!-- Consultant WhatsApp Direct Strip (Zero Email Exposure) -->
+            <div class="hero-contact-strip">
+                <div class="contact-strip-item">
+                    <i class="fa-solid fa-user-tie icon-gold"></i>
+                    <div>
+                        <span class="strip-label" data-i18n="strip_consultants_label">Consultores de Capital</span>
+                        <span class="strip-value">Javier Ignacio Diaz & Daniel Gonzalez</span>
+                    </div>
+                </div>
+                <div class="contact-strip-divider"></div>
+                <div class="contact-strip-item">
+                    <i class="fa-brands fa-whatsapp icon-green"></i>
+                    <div>
+                        <span class="strip-label" data-i18n="strip_wsp_label">WhatsApp Directo Consultores</span>
+                        <div class="strip-numbers">
+                            <a href="https://wa.me/5493512064791" target="_blank" rel="noopener" class="strip-value strip-link">
+                                <strong>J. Diaz:</strong> +54 9 351 2064791
+                            </a>
+                            <span class="sub-sep">|</span>
+                            <a href="https://wa.me/5492974233028" target="_blank" rel="noopener" class="strip-value strip-link">
+                                <strong>D. Gonzalez:</strong> +54 9 2974 23-3028
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Metrics Stats Section -->
+    <section class="stats-section" id="metricas">
+        <div class="container stats-grid">
+            <div class="stat-card">
+                <div class="stat-header">
+                    <i class="fa-solid fa-sack-dollar stat-icon"></i>
+                    <span class="stat-badge" data-i18n="stat_capex_badge">+4.1B USD</span>
+                </div>
+                <h3 class="stat-number" data-target="4136.5">USD 0M</h3>
+                <p class="stat-label" data-i18n="stat_capex_lbl">Volumen Total en Portafolio</p>
+                <p class="stat-sub" data-i18n="stat_capex_sub">24 proyectos de inversión estructurados en Argentina</p>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-header">
+                    <i class="fa-solid fa-solar-panel stat-icon icon-cyan"></i>
+                    <span class="stat-badge" data-i18n="stat_solar_badge">Co-Financiado</span>
+                </div>
+                <h3 class="stat-number" data-target="50">0%</h3>
+                <p class="stat-label" data-i18n="stat_solar_lbl">CAPEX Solar Pre-Financiado</p>
+                <p class="stat-sub" data-i18n="stat_solar_sub">Respaldado por fabricante global de tecnología</p>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-header">
+                    <i class="fa-solid fa-file-contract stat-icon icon-green"></i>
+                    <span class="stat-badge" data-i18n="stat_mater_badge">MATER / PPA</span>
+                </div>
+                <h3 class="stat-number" data-target="20">0 Años</h3>
+                <p class="stat-label" data-i18n="stat_mater_lbl">Plazo PPA Indexado en Dólares</p>
+                <p class="stat-sub" data-i18n="stat_mater_sub">Contratos con industrias y distribuidores</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Showroom Catalog & Advanced Multicriteria Filters -->
+    <section class="projects-section" id="proyectos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="catalog_subtitle">CATÁLOGO EJECUTIVO</span>
+                <h2 class="section-title" data-i18n="catalog_title">Portafolio de Proyectos de Inversión</h2>
+                <p class="section-desc" data-i18n="catalog_desc">Utilice los filtros avanzados por monto, categoría y estado para explorar las oportunidades disponibles.</p>
+                
+                <!-- Advanced Filter Box -->
+                <div class="advanced-filter-panel">
+                    <!-- Row 1: Search text + Sector category + Status -->
+                    <div class="filter-row-primary">
+                        <div class="filter-input-wrap">
+                            <i class="fa-solid fa-magnifying-glass filter-input-icon"></i>
+                            <input type="text" id="filterSearch" class="filter-text-input" placeholder="Buscar por palabra clave..." data-i18n-placeholder="filter_search_placeholder">
+                        </div>
+
+                        <select id="filterCategory" class="filter-select">
+                            <option value="all" data-i18n="filter_category_all">Todos los Sectores</option>
+                            <option value="energia" data-i18n="filter_cat_energia">Energía Solar & Renovable</option>
+                            <option value="hoteleria" data-i18n="filter_cat_hoteleria">Hotelería & Casinos</option>
+                            <option value="agro" data-i18n="filter_cat_agro">Agro, Campo & Industria</option>
+                            <option value="mineria" data-i18n="filter_cat_mineria">Minería & Metales</option>
+                            <option value="petroleo" data-i18n="filter_cat_petroleo">Petróleo, Gas & Infraestructura</option>
+                            <option value="asesoramiento" data-i18n="filter_cat_asesoramiento">Asesoramiento Financiero</option>
+                            <option value="pesca" data-i18n="filter_cat_pesca">Pesca Industrial</option>
+                            <option value="reit" data-i18n="filter_cat_reit">Fondo Inmobiliario REIT</option>
+                        </select>
+
+                        <select id="filterStatus" class="filter-select">
+                            <option value="all" data-i18n="filter_status_all">Todos los Estados</option>
+                            <option value="activo" data-i18n="filter_status_activo">🔵 Activo (Azul)</option>
+                            <option value="tramite" data-i18n="filter_status_tramite">🟡 En trámite (Amarillo)</option>
+                            <option value="vendido" data-i18n="filter_status_vendido">🟢 Vendido (Verde)</option>
+                        </select>
+                    </div>
+
+                    <!-- Row 2: Monto Desde - Hasta (USD Millions) & Presets -->
+                    <div class="filter-row-amount">
+                        <span class="amount-title" data-i18n="filter_amount_title">
+                            <i class="fa-solid fa-sack-dollar text-gold"></i> Monto del Proyecto (USD):
+                        </span>
+                        
+                        <div class="amount-inputs-group">
+                            <input type="number" id="filterMinAmount" class="amount-input" placeholder="Desde USD (M)" data-i18n-placeholder="filter_amount_min" min="0" step="0.5">
+                            <span class="amount-sep">—</span>
+                            <input type="number" id="filterMaxAmount" class="amount-input" placeholder="Hasta USD (M)" data-i18n-placeholder="filter_amount_max" min="0" step="0.5">
+                        </div>
+
+                        <div class="amount-preset-chips">
+                            <button type="button" class="preset-btn active" data-min="" data-max="" data-i18n="filter_preset_all">Todos los Montos</button>
+                            <button type="button" class="preset-btn" data-min="0" data-max="10" data-i18n="filter_preset_under10">&lt; USD 10M</button>
+                            <button type="button" class="preset-btn" data-min="10" data-max="50" data-i18n="filter_preset_10to50">USD 10M - 50M</button>
+                            <button type="button" class="preset-btn" data-min="50" data-max="200" data-i18n="filter_preset_50to200">USD 50M - 200M</button>
+                            <button type="button" class="preset-btn" data-min="200" data-max="9999" data-i18n="filter_preset_over200">&gt; USD 200M</button>
+                        </div>
+                    </div>
+
+                    <!-- Results Bar & Print Selected Projects Action -->
+                    <div class="filter-results-bar">
+                        <span id="resultsCounter">Mostrando 5 de 5 proyectos de inversión</span>
+                        <button type="button" id="btnPrintSelectedProjects" class="btn btn-print-selected-projects" onclick="openSelectedProjectsExecutiveSummaryPrint(event)">
+                            <i class="fa-solid fa-print"></i> <span data-i18n="btn_print_selected_projects">Imprimir Resumen Ejecutivo de Proyectos Seleccionados</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dynamic Project Cards Grid -->
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Rendered dynamically by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Ecosystem & Governance Section -->
+    <section class="ecosystem-section" id="ecosistema">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle" data-i18n="ecosystem_subtitle">SEGURIDAD Y MITIGACIÓN DE RIESGOS</span>
+                <h2 class="section-title" data-i18n="ecosystem_title">Ecosistema Integrado & Garantías de Inversión</h2>
+                <p class="section-desc" style="margin: 0 auto;" data-i18n="ecosystem_desc">Estructuración sólida con mitigación activa de riesgos técnicos, financieros y regulatorios.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fa-solid fa-handshake"></i></div>
+                    <h3 data-i18n="eco_1_title">Alianzas con Fabricantes Líderes</h3>
+                    <p data-i18n="eco_1_desc">En proyectos fotovoltaicos, el 50% del CAPEX es pre-financiado directamente por fabricantes mundiales de primer nivel, reduciendo la exposición inicial de capital.</p>
+                </div>
+                
+                <div class="feature-box">
+                    <div class="feature-icon icon-cyan"><i class="fa-solid fa-file-signature"></i></div>
+                    <h3 data-i18n="eco_2_title">Contratos PPA & Renta Dolarizada</h3>
+                    <p data-i18n="eco_2_desc">Acuerdos de compra de energía a largo plazo (15 a 20 años) indexados al USD, garantizando predictibilidad total de flujos de caja y rentabilidad sostenida.</p>
+                </div>
+                
+                <div class="feature-box">
+                    <div class="feature-icon icon-gold"><i class="fa-solid fa-award"></i></div>
+                    <h3 data-i18n="eco_3_title">Certificación Global MSC & ESG</h3>
+                    <p data-i18n="eco_3_desc">En el sector pesquero de la Patagonia, las pesquerías operan bajo normas internacionales estrictas MSC Certified, asegurando acceso prioritario a mercados de exportación.</p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon icon-green"><i class="fa-solid fa-shield-cat"></i></div>
+                    <h3 data-i18n="eco_4_title">Construcción Llave en Mano (EPC)</h3>
+                    <p data-i18n="eco_4_desc">Ingeniería de detalle, montaje y puesta en marcha ejecutados bajo contratos cerrados de tarifa fija para neutralizar desvíos presupuestarios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Dossier Section (Zero Email Exposure to Guest Clients) -->
+    <section class="contact-section" id="contacto">
+        <div class="container">
+            <div class="contact-card-wrapper">
+                
+                <!-- Left Info Box: WhatsApp Only -->
+                <div class="contact-info-panel">
+                    <span class="gold-badge" data-i18n="contact_tag">CANAL EJECUTIVO DIRECTO</span>
+                    <h2 data-i18n="contact_title">Consultas Directas con Consultores de Capital</h2>
+                    <p class="contact-intro" data-i18n="contact_desc">
+                        Comuníquese directamente con nuestros consultores estratégicos vía WhatsApp para solicitar memorandos de entendimiento (MoU), informes de debida diligencia o acordar estructuras conjuntas.
+                    </p>
+
+                    <div class="consultants-stack">
+                        <!-- Consultant 1: Javier Ignacio Diaz -->
+                        <div class="official-contact-card">
+                            <div class="contact-avatar avatar-gold">
+                                <i class="fa-solid fa-user-tie"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Javier Ignacio Diaz</h3>
+                                <span class="contact-role">Consultor Capital Introducer & Finder</span>
+                                <div class="contact-phone-row">
+                                    <i class="fa-brands fa-whatsapp icon-green"></i>
+                                    <a href="https://wa.me/5493512064791" target="_blank" rel="noopener" class="phone-link">+54 9 351 2064791</a>
+                                </div>
+                                <a href="https://wa.me/5493512064791?text=Hola%20Javier%2C%20quisiera%20solicitar%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20proyectos%20de%20Energy%20CPY" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm mt-2">
+                                    <i class="fa-brands fa-whatsapp"></i> <span data-i18n="wsp_btn_chat_javier">Chat en WhatsApp con Javier Diaz</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Consultant 2: Daniel Gonzalez -->
+                        <div class="official-contact-card">
+                            <div class="contact-avatar avatar-cyan">
+                                <i class="fa-solid fa-user-tie"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Daniel Gonzalez</h3>
+                                <span class="contact-role">Consultor Capital Introducer & Finder</span>
+                                <div class="contact-phone-row">
+                                    <i class="fa-brands fa-whatsapp icon-green"></i>
+                                    <a href="https://wa.me/5492974233028" target="_blank" rel="noopener" class="phone-link">+54 9 2974 23-3028</a>
+                                </div>
+                                <a href="https://wa.me/5492974233028?text=Hola%20Daniel%2C%20quisiera%20solicitar%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20proyectos%20de%20Energy%20CPY" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm mt-2">
+                                    <i class="fa-brands fa-whatsapp"></i> <span data-i18n="wsp_btn_chat_daniel">Chat en WhatsApp con Daniel Gonzalez</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Form Box (Silent Dispatch to Javier/Daniel Email) -->
+                <div class="contact-form-panel">
+                    <h3 data-i18n="form_title">Solicitar Dossier / Coordinar Reunión</h3>
+                    <p data-i18n="form_desc">Complete los campos y el sistema derivará automáticamente su solicitud al consultor especialista en la temática.</p>
+
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <!-- Row 1: Nombre & Empresa -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="formName" data-i18n="form_name">Nombre Completo *</label>
+                                <input type="text" id="formName" class="form-input" placeholder="Ej. Lic. Fernando Morales" data-i18n-placeholder="form_name_ph" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="formCompany" data-i18n="form_company">Empresa / Fondo / Institución</label>
+                                <input type="text" id="formCompany" class="form-input" placeholder="Ej. Austral Capital Partners" data-i18n-placeholder="form_company_ph">
+                            </div>
+                        </div>
+
+                        <!-- Row 2: Email & Teléfono -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="formEmail" data-i18n="form_email">Correo Electrónico de Contacto *</label>
+                                <input type="email" id="formEmail" class="form-input" placeholder="inversor@ejemplo.com" data-i18n-placeholder="form_email_ph" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="formPhone" data-i18n="form_phone">Teléfono / WhatsApp *</label>
+                                <input type="tel" id="formPhone" class="form-input" placeholder="+54 9 11 5555-5555" data-i18n-placeholder="form_phone_ph" required>
+                            </div>
+                        </div>
+
+                        <!-- Row 3: Proyecto o Temática -->
+                        <div class="form-group">
+                            <label for="formProject" data-i18n="form_project_lbl">Proyecto o Temática de Interés *</label>
+                            <select id="formProject" class="form-input" required>
+                                <option value="" disabled selected data-i18n="form_project_ph">Seleccione un proyecto o temática...</option>
+                                <optgroup label="► Especialidad: Javier Diaz (Energía Solar, Minería, Agroindustria, Ingeniería, English)">
+                                    <option value="Parque Solar Sol de los Cuatro Vientos 300 MW (USD 300M)">Parque Solar Sol de los Cuatro Vientos 300 MW (USD 300M)</option>
+                                    <option value="Parque Solar 30 MW Vaca Muerta (USD 30M)">Parque Solar 30 MW Vaca Muerta (USD 30M)</option>
+                                    <option value="Parque Solar Fotovoltaico MATER 50 MW - Salta (USD 50M)">Parque Solar Fotovoltaico MATER 50 MW - Salta (USD 50M)</option>
+                                    <option value="Proyecto Minero Diente Verde Oro & Cobre (USD 60M)">Proyecto Minero Diente Verde Oro & Cobre (USD 60M)</option>
+                                    <option value="Cantera de Mármol & Travertino San Luis (USD 50M)">Cantera de Mármol & Travertino San Luis (USD 50M)</option>
+                                    <option value="Proyecto Explotación de Oro San Juan (USD 150M)">Proyecto Explotación de Oro San Juan (USD 150M)</option>
+                                    <option value="Proyecto Litio Catamarca (USD 11M)">Proyecto Litio Catamarca (USD 11M)</option>
+                                    <option value="Estancia Productiva 17.000 ha con Riego Mendoza (USD 60M)">Estancia Productiva 17.000 ha con Riego Mendoza (USD 60M)</option>
+                                    <option value="Proyectos de Ingeniería e Infraestructura Crítica">Proyectos de Ingeniería e Infraestructura Crítica</option>
+                                    <option value="English Language Inquiries / Foreign Investment Desk">English Language Inquiries / Foreign Investment Desk</option>
+                                </optgroup>
+                                <optgroup label="► Especialidad: Daniel Gonzalez (Petróleo & Gas, Hotelería, Pesca, REITs, Finanzas)">
+                                    <option value="Oferta de Refineria y explotacion de pozos - La Pampa Argentina (USD 180M)">Oferta de Refineria y explotacion de pozos - La Pampa Argentina (USD 180M)</option>
+                                    <option value="Complejo de Refinación y Poliductos NOA - Salta Argentina (USD 50M)">Complejo de Refinación y Poliductos NOA - Salta Argentina (USD 50M)</option>
+                                    <option value="Cuenca Hidrocarburífera Palermo Aike Chubut (USD 200M)">Cuenca Hidrocarburífera Palermo Aike Chubut (USD 200M)</option>
+                                    <option value="Vaca Muerta 3 Refinerías y Puerto Petrolero (USD 350M)">Vaca Muerta 3 Refinerías y Puerto Petrolero (USD 350M)</option>
+                                    <option value="Vaca Muerta Operadora 15 Concesiones (USD 340M)">Vaca Muerta Operadora 15 Concesiones (USD 340M)</option>
+                                    <option value="Proyecto Pozo Salta — Infraestructura & Secado de Cuttings (USD 1.860M Flexible)">Proyecto Pozo Salta — Infraestructura & Secado de Cuttings (USD 1.860M Flexible)</option>
+                                    <option value="Hotel & Casino Mendoza 3 Estrellas (USD 40M)">Hotel & Casino Mendoza 3 Estrellas (USD 40M)</option>
+                                    <option value="Hotel Casino Mendoza 5 Estrellas (USD 60M)">Hotel Casino Mendoza 5 Estrellas (USD 60M)</option>
+                                    <option value="Hotel de Lujo Bariloche (Private Placement Off-Market)">Hotel de Lujo Bariloche (Private Placement Off-Market)</option>
+                                    <option value="Hotel Boutique de Lujo Córdoba (Private Placement Off-Market)">Hotel Boutique de Lujo Córdoba (Private Placement Off-Market)</option>
+                                    <option value="Proyecto 6.6 Pesca Industrial Gran Escala Patagonia (USD 310M Venta)">Proyecto 6.6 Pesca Industrial Gran Escala Patagonia (USD 310M Venta)</option>
+                                    <option value="Proyecto 6.7 Ecosistema Pesquero Integrado Patagonia (USD 5.5M)">Proyecto 6.7 Ecosistema Pesquero Integrado Patagonia (USD 5.5M)</option>
+                                    <option value="ENERGY CPY Argentina REIT Strategy 2026 (USD 30M)">ENERGY CPY Argentina REIT Strategy 2026 (USD 30M)</option>
+                                    <option value="Gestión y Administración Integral de Grupos Inversores">Gestión y Administración Integral de Grupos Inversores</option>
+                                    <option value="Financiamiento Proyectos Gubernamentales / RIGI">Financiamiento Proyectos Gubernamentales / RIGI</option>
+                                    <option value="Gestión Bienes Raíces & Parques Logísticos">Gestión Bienes Raíces & Parques Logísticos</option>
+                                </optgroup>
+                                <option value="Consulta General de Portafolio / Co-Inversión">Consulta General de Portafolio / Co-Inversión</option>
+                            </select>
+                        </div>
+
+                        <!-- Dynamic Assigned Specialist Indicator -->
+                        <div id="formSpecialistBadge" class="specialist-badge-box" style="display: none;">
+                            <!-- Injected dynamically -->
+                        </div>
+
+                        <div class="form-group">
+                            <label for="formMessage" data-i18n="form_message_lbl">Mensaje o Requerimiento Específico</label>
+                            <textarea id="formMessage" class="form-input form-textarea" rows="4" placeholder="Indique ticket estimado de inversión, plazo previsto o detalle de consulta..." data-i18n-placeholder="form_message_ph"></textarea>
+                        </div>
+
+                        <button type="submit" id="btnSubmitContact" class="btn btn-primary-gold btn-block">
+                            <i class="fa-solid fa-paper-plane"></i> <span data-i18n="form_btn_submit">Enviar Solicitud a Consultores</span>
+                        </button>
+                    </form>
+                    
+                    <!-- Success Executive Message (Zero email displayed) -->
+                    <div id="formSuccessMessage" style="display: none;">
+                        <!-- Injected dynamically by JS -->
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="brand-logo">
+                    <span class="brand-title">ENERGY <span class="accent">CPY</span></span>
+                </a>
+                <p data-i18n="brand_sub">INVESTMENT SHOWROOM</p>
+            </div>
+            
+            <div class="footer-meta">
+                <p data-i18n="footer_rights">© 2026 Energy CPY — Todos los derechos reservados.</p>
+                <p data-i18n="footer_domain">Desplegado bajo el dominio oficial inventarioenergycpy.github.io</p>
+                <p>
+                    WhatsApp: <strong>Javier Ignacio Diaz</strong> (<a href="https://wa.me/5493512064791" target="_blank" class="text-gold">+54 9 351 2064791</a>) | 
+                    <strong>Daniel Gonzalez</strong> (<a href="https://wa.me/5492974233028" target="_blank" class="text-gold">+54 9 2974 23-3028</a>)
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Project & Slide Viewer Modal -->
+    <div class="modal-backdrop" id="projectModal" onclick="closeModalOnBackdrop(event)">
+        <div class="modal-container" id="projectModalContainer">
+            <div class="modal-header">
+                <div class="modal-title-group">
+                    <span class="modal-tag" id="modalTag">Categoría</span>
+                    <span class="card-status-badge status-badge-activo" id="modalStatusBadge">
+                        <span class="status-indicator-dot"></span> Activo
+                    </span>
+                    <h2 class="modal-title" id="modalTitle">Título del Proyecto</h2>
+                </div>
+                <div class="modal-header-actions">
+                    <button type="button" class="btn-toggle-observations" id="toggleObservationsBtn" onclick="togglePresentationObservations()" title="Mostrar u Ocultar Observaciones y Ficha Técnica">
+                        <i class="fa-solid fa-table-columns" id="toggleObservationsIcon"></i>
+                        <span id="toggleObservationsText">Ocultar Observaciones</span>
+                    </button>
+                    <button type="button" class="modal-close-btn" onclick="closeProjectModal()" aria-label="Cerrar Modal">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="modal-body">
+                <!-- Left: Interactive Slide Viewer -->
+                <div class="slide-viewer-container">
+                    <div class="slide-main-stage">
+                        <button class="slide-nav-btn prev-btn" id="slidePrevBtn" onclick="changeSlide(-1)" aria-label="Diapositiva Anterior">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        
+                        <img src="" id="modalSlideImg" alt="Diapositiva del Proyecto" class="slide-main-img">
+                        
+                        <button class="slide-nav-btn next-btn" id="slideNextBtn" onclick="changeSlide(1)" aria-label="Diapositiva Siguiente">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+
+                        <!-- Botón flotante para alternar observaciones -->
+                        <button type="button" class="slide-stage-edge-toggle" id="edgeToggleBtn" onclick="togglePresentationObservations()" title="Desplegar u Ocultar Observaciones">
+                            <i class="fa-solid fa-chevron-right" id="edgeToggleIcon"></i>
+                        </button>
+                        
+                        <div class="slide-counter-badge" id="slideCounter">
+                            Diapositiva 1 / 13
+                        </div>
+                    </div>
+
+                    <!-- Slide Thumbnails Strip -->
+                    <div class="slide-thumbnails-strip" id="modalThumbnails">
+                        <!-- Rendered dynamically -->
+                    </div>
+                </div>
+
+                <!-- Right: Detailed Project Info & Actions -->
+                <div class="project-info-panel">
+                    <h3 class="panel-heading"><i class="fa-solid fa-circle-info text-gold"></i> <span data-i18n="modal_tech_sheet">Ficha Técnica del Proyecto</span></h3>
+                    <p class="panel-desc" id="modalDesc">Descripción completa del proyecto...</p>
+
+                    <div class="panel-highlights-box">
+                        <h4 class="box-title"><i class="fa-solid fa-list-check text-cyan"></i> <span data-i18n="modal_highlights">Puntos Clave de Inversión</span></h4>
+                        <ul class="highlights-list" id="modalHighlights">
+                            <!-- Rendered dynamically -->
+                        </ul>
+                    </div>
+
+                    <div class="panel-metrics-summary" id="modalMetrics">
+                        <!-- Rendered dynamically -->
+                    </div>
+
+                    <div class="panel-cta-group">
+                        <button type="button" id="modalOnePagerBtn" onclick="openOnePager(currentProjectId)" class="btn btn-gold btn-block" style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                            <i class="fa-solid fa-file-contract"></i> <span data-i18n="modal_btn_onepager">Ver y Descargar Resumen Ejecutivo (1 Pág. A4)</span>
+                        </button>
+                        <a href="presentacion-servicios-ejecutiva.html" target="_blank" id="modalInteractivePresBtn" class="btn btn-interactive-pres btn-block" style="display: none; align-items: center; justify-content: center; gap: 8px; margin-top: 8px; text-decoration: none;">
+                            <i class="fa-solid fa-chalkboard-user"></i> <span data-i18n="modal_btn_interactive_pres">Abrir Presentación Ejecutiva Interactiva & Imprimible (Completa)</span>
+                        </a>
+                        <div class="modal-wsp-grid">
+                            <a href="#" id="modalWspDiaz" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                                <i class="fa-brands fa-whatsapp"></i> <span data-i18n="modal_wsp_javier">WhatsApp Javier Diaz</span>
+                            </a>
+                            <a href="#" id="modalWspGonzalez" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                                <i class="fa-brands fa-whatsapp"></i> <span data-i18n="modal_wsp_daniel">WhatsApp Daniel Gonzalez</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Consultant Admin Authentication & Status Management Modal -->
+    <div class="modal-backdrop" id="adminAuthModal" onclick="closeModalOnBackdrop(event)">
+        <div class="admin-modal-card">
+            
+            <!-- Step 1: Consultant Email Authentication -->
+            <div id="adminAuthStep" class="admin-auth-box">
+                <div class="admin-lock-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Acceso Exclusivo para Consultores</h3>
+                <p>Ingrese su correo corporativo autorizado (Javier Diaz / Daniel Gonzalez) para gestionar el estado de avance de los proyectos.</p>
+                
+                <div id="adminAuthError" class="admin-auth-error">
+                    Correo electrónico no autorizado.
+                </div>
+
+                <div class="form-group">
+                    <input type="email" id="adminEmailInput" class="form-input" placeholder="correo@autorizado.com" autocomplete="off">
+                </div>
+
+                <div style="display: flex; gap: 12px; margin-top: 20px;">
+                    <button type="button" class="btn btn-primary-gold" style="flex-grow: 1;" onclick="validateAdminEmail()">
+                        <i class="fa-solid fa-key"></i> Validar y Acceder
+                    </button>
+                    <button type="button" class="btn btn-glass" onclick="closeAdminModal()">
+                        Cancelar
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 2: Project Status Management Panel -->
+            <div id="adminPanelStep" style="display: none;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                    <div>
+                        <h3 style="font-family: var(--font-heading); font-size: 1.3rem; color: #fff;">Gestión de Estado de Proyectos</h3>
+                        <span style="font-size: 0.8rem; color: var(--accent-gold);">Sesión de Consultor Activa</span>
+                    </div>
+                    <button type="button" class="modal-close-btn" onclick="closeAdminModal()" aria-label="Cerrar">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 16px;">
+                    Seleccione el estado de avance para cada proyecto en el catálogo: 
+                    <strong style="color: #38bdf8;">🔵 Activo (Azul)</strong>, 
+                    <strong style="color: #fbbf24;">🟡 En trámite (Amarillo)</strong>, 
+                    <strong style="color: #34d399;">🟢 Vendido (Verde)</strong>.
+                </p>
+
+                <!-- Project List -->
+                <div class="admin-project-list" id="adminProjectList">
+                    <!-- Rendered dynamically -->
+                </div>
+
+                <div style="display: flex; gap: 12px; margin-top: 24px;">
+                    <button type="button" class="btn btn-primary-gold" style="flex-grow: 1;" onclick="saveAdminChangesAndClose()">
+                        <i class="fa-solid fa-floppy-disk"></i> Guardar y Aplicar Cambios
+                    </button>
+                    <button type="button" class="btn btn-glass" onclick="closeAdminModal()">
+                        Cerrar
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+        <!-- ==========================================================================
+         One-Pager Executive Summary Modal (1-Page A4 with Energy CPY 4v Watermark 60% Transparency)
+         Powered by: exportacion-imprimible-marca-agua-energycpy (js/export-print-module.js)
+         ========================================================================== -->
+    <div class="modal-backdrop" id="onePagerModal" onclick="closeModalOnBackdrop(event)">
+        <div class="one-pager-modal-container">
+            <div class="one-pager-actions-bar no-print">
+                <div class="one-pager-actions-left">
+                    <span class="badge-onepager-live"><i class="fa-solid fa-file-contract"></i> Resumen Ejecutivo Imprimible (Marca de Agua 60% & Registro Energy CPY)</span>
+                </div>
+                <div class="one-pager-actions-right">
+                    <button type="button" class="btn btn-toggle-print-preview" id="btnTogglePrintPreview" onclick="toggleOnePagerPrintPreview()">
+                        <i class="fa-solid fa-eye"></i> Vista Imprimible (Fondo Blanco)
+                    </button>
+                    <button type="button" class="btn btn-print-pdf" onclick="printOnePager()">
+                        <i class="fa-solid fa-print"></i> Imprimir / Guardar en PDF
+                    </button>
+                    <button type="button" class="modal-close-btn" onclick="closeOnePager()" aria-label="Cerrar Resumen">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Printable A4 Sheet -->
+            <div class="one-pager-sheet-scroll">
+                <div class="one-pager-sheet" id="onePagerSheet">
+                    <!-- Watermark Overlay (Energy CPY 4v Logo — 60% Transparency / opacity: 0.40 Centered Max Fit) -->
+                    <div class="one-pager-watermark">
+                        <img src="assets/images/logo-energy-cpy-4v-transparente.png" alt="Marca de Agua Oficial Energy CPY" class="ecpy-watermark-img" />
+                    </div>
+                    
+                    <!-- Dynamic Content Injected by main.js & export-print-module.js -->
+                    <div id="onePagerContent">
+                        <!-- Dynamic executive summary content -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Marca de Agua Global Fija para Impresión Multi-Página (se repite en cada hoja impresa en cualquier formato de papel) -->
+    <div id="ecpyGlobalPrintWatermark" class="ecpy-global-print-watermark" aria-hidden="true">
+        <img src="assets/images/logo-energy-cpy-4v-transparente.png" alt="Marca de Agua Oficial Energy CPY" class="ecpy-watermark-img" />
+    </div>
+
+    <!-- Energy CPY Printable Export & Watermark Module -->
+    <script src="js/export-print-module.js"></script>
+    <!-- Main JavaScript File -->
+    <script src="js/main.js"></script>
+</body>
+</html>
