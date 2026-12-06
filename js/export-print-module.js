@@ -166,7 +166,7 @@ function buildSingleProjectTransposedPrintSection(p, langData, consultant, isEn,
             <div class="print-transposed-card">
                 <div class="print-transposed-header">
                     <span><i class="fa-solid fa-table-list"></i> ${isEn ? "TRANSPOSED EXECUTIVE DATA SHEET (SELECTED PROJECT)" : "FICHA TÉCNICA Y FINANCIERA TRANSPUESTA DEL PROYECTO SELECCIONADO"}</span>
-                    <span>REF: ECPY-${p.id.toUpperCase()}</span>
+                    <span>REF: ECPY-${(p.refCode || p.id).toUpperCase()}</span>
                 </div>
                 <table class="print-transposed-table">
                     <tbody>
@@ -306,7 +306,7 @@ function buildSingleProjectTransposedPrintSection(p, langData, consultant, isEn,
             <div class="print-summary-totals-card">
                 <div class="print-summary-header">
                     <span><i class="fa-solid fa-file-signature"></i> ${isEn ? "EXECUTIVE SUMMARY TOTALS — SELECTED PROJECT" : "TABLA RESUMEN DE INDICADORES CONSOLIDADOS DEL PROYECTO SELECCIONADO"}</span>
-                    <span>REF: ECPY-${p.id.toUpperCase()}</span>
+                    <span>REF: ECPY-${(p.refCode || p.id).toUpperCase()}</span>
                 </div>
                 <table class="print-transposed-table">
                     <tbody>
@@ -518,7 +518,7 @@ function openSelectedProjectsExecutiveSummaryPrint(event, autoPrint) {
             <div class="print-transposed-card">
                 <div class="print-transposed-header">
                     <span>PROYECTO SELECCIONADO #${num} — ${projTitle.toUpperCase()}</span>
-                    <span>REF: ECPY-${p.id.toUpperCase()} | ${projCatTag.toUpperCase()}</span>
+                    <span>REF: ECPY-${(p.refCode || p.id).toUpperCase()} | ${projCatTag.toUpperCase()}</span>
                 </div>
                 <table class="print-transposed-table">
                     <tbody>
