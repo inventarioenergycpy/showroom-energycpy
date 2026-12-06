@@ -1901,9 +1901,9 @@ body {
     /* Encabezado móvil: marca en 2 líneas sin cortes y barra derecha compacta (antes desbordaba a 480 px en 375 px) */
     .brand-logo { gap: 8px; }
     .brand-text { white-space: nowrap; }
-    .logo-icon { height: 38px; }
-    .brand-title { font-size: 1.08rem; }
-    .brand-sub { font-size: 0.68rem; }
+    .logo-icon { height: 36px; }
+    .brand-title { font-size: 1rem; }
+    .brand-sub { font-size: 0.64rem; }
     .nav-right-cluster { gap: 6px; }
     .lang-pill-btn { padding: 5px 7px; }
     .lang-pill-btn .flag-emoji { display: none; }
@@ -1914,9 +1914,9 @@ body {
 }
 
 @media (max-width: 380px) {
-    .logo-icon { height: 32px; }
-    .brand-title { font-size: 0.98rem; }
-    .brand-sub { font-size: 0.6rem; }
+    .logo-icon { height: 30px; }
+    .brand-title { font-size: 0.92rem; }
+    .brand-sub { font-size: 0.58rem; }
     .lang-pill-btn { padding: 4px 6px; font-size: 0.75rem; }
     .btn-nav-admin { padding: 6px 8px; }
     .brand-logo { gap: 6px; }
