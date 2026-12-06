@@ -3393,3 +3393,219 @@ body {
         overflow-wrap: anywhere;
     }
 }
+
+/* Resumen ejecutivo en pantalla (2026-12-06): la hoja se estiraba al alto visible y el resto quedaba recortado
+   (no se llegaba al consultor ni al aviso legal). Hoja con su alto natural y desplazamiento en el contenedor. */
+@media screen {
+    .one-pager-sheet-scroll {
+        min-height: 0;
+        align-items: flex-start;
+    }
+}
+
+/* Resumen ejecutivo en celular (2026-12-06): pantalla completa, barra compacta y cerrar siempre visible */
+@media screen and (max-width: 640px) {
+    #onePagerModal {
+        padding: 0;
+        align-items: stretch;
+    }
+
+    .one-pager-modal-container {
+        width: 100%;
+        max-width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        max-height: 100dvh;
+        border: none;
+        border-radius: 0;
+        animation: none;
+    }
+
+    .one-pager-actions-bar {
+        position: relative;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 8px 10px;
+        flex-shrink: 0;
+    }
+
+    .one-pager-actions-left {
+        flex: 1 1 100%;
+        min-width: 0;
+        padding-right: 52px; /* lugar para el botón cerrar */
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+    }
+
+    .badge-onepager-live {
+        font-size: 0.66rem;
+        letter-spacing: 0.03em;
+        line-height: 1.3;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .badge-onepager-live i {
+        margin-right: 4px;
+    }
+
+    .one-pager-actions-right {
+        flex: 1 1 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .one-pager-actions-right .btn {
+        min-height: 44px;
+        padding: 6px 8px;
+        font-size: 0.74rem;
+        line-height: 1.2;
+        justify-content: center;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .one-pager-actions-bar .modal-close-btn {
+        position: absolute;
+        top: 8px;
+        right: 10px;
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.15rem;
+        z-index: 20;
+    }
+
+    .one-pager-sheet-scroll {
+        flex: 1 1 auto;
+        min-height: 0; /* sin esto el hijo flex no se achica y no hay desplazamiento */
+        overflow-y: auto;
+        display: block; /* en fila flex la hoja se estiraba al alto visible y se recortaba */
+        padding: 8px;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior: contain;
+    }
+
+    .one-pager-sheet {
+        padding: 14px 12px;
+        border-radius: 10px;
+    }
+
+    .op-header {
+        flex-direction: column;
+        gap: 8px;
+        padding-bottom: 10px;
+        margin-bottom: 10px;
+    }
+
+    .op-meta-box {
+        text-align: left;
+    }
+
+    .op-brand-title {
+        font-size: 1.1rem;
+    }
+
+    .op-brand-sub {
+        font-size: 0.62rem;
+        letter-spacing: 0.06em;
+    }
+
+    .op-ref-code {
+        font-size: 0.72rem;
+        overflow-wrap: anywhere;
+    }
+
+    .op-project-title {
+        font-size: 1.15rem;
+        line-height: 1.25;
+    }
+
+    .op-location {
+        font-size: 0.78rem;
+    }
+
+    .op-deal-bar,
+    .op-metrics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .op-deal-col,
+    .op-metric-box {
+        min-width: 0;
+    }
+
+    .op-deal-val,
+    .op-metric-val {
+        font-size: 0.86rem;
+        overflow-wrap: anywhere;
+    }
+
+    .op-financial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .op-card-block,
+    .op-financial-protocol-box {
+        padding: 10px 12px;
+    }
+
+    .op-desc-text,
+    .op-highlights-list li {
+        font-size: 0.78rem;
+    }
+
+    .op-print-company-registry {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .op-print-reg-col,
+    .op-print-reg-right {
+        text-align: left;
+        overflow-wrap: anywhere;
+    }
+
+    .print-transposed-table,
+    .print-transposed-table th,
+    .print-transposed-table td {
+        overflow-wrap: anywhere;
+        word-break: normal;
+    }
+
+    .screen-only-wide-table {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}
+
+/* Página en celulares de 360-412 px (2026-12-06): la grilla pedía 360 px por columna y la barra superior
+   sumaba 385 px; el navegador achicaba toda la vista. */
+@media screen and (max-width: 640px) {
+    .projects-grid {
+        grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
+        gap: 20px;
+    }
+
+    .nav-container {
+        padding-left: 12px;
+        padding-right: 12px;
+        gap: 8px;
+    }
+}
+
+@media screen and (max-width: 340px) {
+    .nav-container { padding-left: 8px; padding-right: 8px; gap: 4px; }
+    .brand-sub { display: none; }
+    .nav-right-cluster { gap: 2px; }
+    .amount-inputs-group { flex-wrap: wrap; }
+    .amount-inputs-group > * { min-width: 0; flex: 1 1 120px; }
+}

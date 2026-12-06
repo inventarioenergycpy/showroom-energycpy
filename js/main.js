@@ -4637,7 +4637,7 @@ function openOnePager(projectId, event) {
                 <a href="mailto:${consultant.internalEmail}?subject=${encodeURIComponent(onePagerTitle)}" class="op-btn-email">
                     <i class="fa-solid fa-envelope"></i> ${consultant.internalEmail}
                 </a>
-                <a href="#contacto" onclick="closeOnePager()" class="op-btn-email">
+                <a href="#contacto" onclick="closeOnePager(event, 'contacto')" class="op-btn-email">
                     <i class="fa-solid fa-file-signature"></i> ${isEn ? "Request Data Room" : "Solicitar Dossier"}
                 </a>
             </div>
@@ -4654,15 +4654,58 @@ function openOnePager(projectId, event) {
 
     modal.style.display = "flex";
     document.body.style.overflow = "hidden";
+    marcarOnePagerEnHistorial();
 }
 
-function closeOnePager() {
+// Botón o gesto "atrás" del celular: cierra el resumen en lugar de salir del sitio (2026-12-06)
+let onePagerDestinoAlCerrar = null;
+
+function marcarOnePagerEnHistorial() {
+    // Cada resumen se abre desde arriba (el contenedor ahora se desplaza)
+    const sc = document.querySelector("#onePagerModal .one-pager-sheet-scroll");
+    if (sc) sc.scrollTop = 0;
+    if (!(history.state && history.state.ecpyOnePager)) {
+        history.pushState({ ecpyOnePager: true }, "");
+    }
+}
+
+function ocultarOnePager() {
     const modal = document.getElementById("onePagerModal");
+    const estabaAbierto = !!modal && modal.style.display !== "none" && modal.style.display !== "";
     if (modal) {
         modal.style.display = "none";
     }
     document.body.style.overflow = "auto";
+    return estabaAbierto;
 }
+
+function irADestinoOnePager() {
+    const destino = onePagerDestinoAlCerrar;
+    onePagerDestinoAlCerrar = null;
+    if (destino) {
+        // Después de volver en el historial el navegador restaura la posición; desplazar en el siguiente ciclo
+        setTimeout(() => {
+            const el = document.getElementById(destino);
+            if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+        }, 80);
+    }
+}
+
+function closeOnePager(event, destino) {
+    if (event && destino) event.preventDefault();
+    onePagerDestinoAlCerrar = destino || null;
+    const estabaAbierto = ocultarOnePager();
+    if (estabaAbierto && history.state && history.state.ecpyOnePager) {
+        history.back(); // el popstate lleva al destino, si lo hay
+    } else {
+        irADestinoOnePager();
+    }
+}
+
+window.addEventListener("popstate", () => {
+    ocultarOnePager();
+    irADestinoOnePager();
+});
 
 function printOnePager() {
     window.print();

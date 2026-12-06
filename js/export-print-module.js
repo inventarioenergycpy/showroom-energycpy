@@ -700,6 +700,7 @@ function openSelectedProjectsExecutiveSummaryPrint(event, autoPrint) {
 
     modal.style.display = "flex";
     document.body.style.overflow = "hidden";
+    if (typeof marcarOnePagerEnHistorial === "function") marcarOnePagerEnHistorial();
 
     if (autoPrint) {
         toggleOnePagerPrintPreview(true);
