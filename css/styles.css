@@ -2516,8 +2516,21 @@ body {
     color: #f5d061;
 }
 
+.op-consultant-email {
+    font-size: 0.78rem;
+    color: #cbd5e1;
+    overflow-wrap: anywhere;
+}
+
+.op-consultant-email a {
+    color: #f5d061;
+    font-weight: 700;
+    text-decoration: none;
+}
+
 .op-consultant-links {
     display: flex;
+    flex-wrap: wrap;
     gap: 8px;
 }
 
@@ -3022,6 +3035,8 @@ body {
     .op-market-text,
     .op-consultant-name,
     .op-consultant-role,
+    .op-consultant-email,
+    .op-consultant-email a,
     .op-legal-disclaimer {
         color: #000000 !important;
         text-shadow: none !important;
@@ -3357,5 +3372,24 @@ body {
     .op-footer-box {
         margin-top: 6px !important;
         padding: 5px 8px !important;
+    }
+}
+
+/* Resumen ejecutivo en celular (2026-12-06): consultor arriba y botones de contacto debajo, a todo el ancho */
+@media screen and (max-width: 640px) {
+    .op-footer-box {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .op-consultant-links {
+        flex-direction: column;
+    }
+
+    .op-consultant-links a {
+        justify-content: center;
+        min-height: 44px;
+        overflow-wrap: anywhere;
     }
 }

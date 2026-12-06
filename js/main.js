@@ -4626,12 +4626,16 @@ function openOnePager(projectId, event) {
                 <div class="op-consultant-avatar">${consultant.name.charAt(0)}</div>
                 <div>
                     <div class="op-consultant-name">${consultant.name} — <span style="font-weight:700;">WhatsApp: ${consultant.phone}</span></div>
+                    <div class="op-consultant-email">${isEn ? "Corporate email" : "Correo corporativo"}: <a href="mailto:${consultant.internalEmail}?subject=${encodeURIComponent(onePagerTitle)}">${consultant.internalEmail}</a></div>
                     <div class="op-consultant-role">${isEn ? consultant.role_en : consultant.role_es}</div>
                 </div>
             </div>
             <div class="op-consultant-links no-print">
                 <a href="${wspUrl}" target="_blank" rel="noopener" class="op-btn-wsp">
                     <i class="fa-brands fa-whatsapp"></i> WhatsApp Directo (${consultant.phone})
+                </a>
+                <a href="mailto:${consultant.internalEmail}?subject=${encodeURIComponent(onePagerTitle)}" class="op-btn-email">
+                    <i class="fa-solid fa-envelope"></i> ${consultant.internalEmail}
                 </a>
                 <a href="#contacto" onclick="closeOnePager()" class="op-btn-email">
                     <i class="fa-solid fa-file-signature"></i> ${isEn ? "Request Data Room" : "Solicitar Dossier"}

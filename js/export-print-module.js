@@ -53,7 +53,8 @@ const ENERGY_CPY_EXPORT_REGISTRY = {
             role_es: "Consultor Especialista — Energía Solar, BESS, Minería, Agroindustria & Ingeniería",
             role_en: "Specialist Consultant — Solar Energy, BESS, Mining, Agribusiness & Engineering",
             phoneDisplay: "+54 9 351 2064791",
-            phoneClean: "5493512064791"
+            phoneClean: "5493512064791",
+            email: "jidiaz@energycpy.com"
         },
         daniel: {
             id: "daniel",
@@ -61,7 +62,8 @@ const ENERGY_CPY_EXPORT_REGISTRY = {
             role_es: "Consultor Especialista — Petróleo & Gas, Pesca Industrial, Hotelería & Real Estate (REIT)",
             role_en: "Specialist Consultant — Oil & Gas, Industrial Fishing, Hospitality & Real Estate (REIT)",
             phoneDisplay: "+54 9 2974 23-3028",
-            phoneClean: "5492974233028"
+            phoneClean: "5492974233028",
+            email: "dgonzalez@energycpy.com"
         }
     }
 };
@@ -320,7 +322,7 @@ function buildSingleProjectTransposedPrintSection(p, langData, consultant, isEn,
                         </tr>
                         <tr>
                             <th>${isEn ? "Assigned Specialist Consultant & Direct Contact" : "Consultor Especialista Asignado al Proyecto"}</th>
-                            <td><strong>${consultant.name}</strong> (${isEn ? consultant.role_en : consultant.role_es}) — WhatsApp Oficial: <strong>${consultant.phoneDisplay || consultant.phone}</strong></td>
+                            <td><strong>${consultant.name}</strong> (${isEn ? consultant.role_en : consultant.role_es}) — WhatsApp Oficial: <strong>${consultant.phoneDisplay || consultant.phone}</strong> | ${isEn ? "Corporate Email" : "Correo corporativo"}: <strong>${consultant.internalEmail || consultant.email}</strong></td>
                         </tr>
                     </tbody>
                 </table>
@@ -336,7 +338,7 @@ function buildSingleProjectTransposedPrintSection(p, langData, consultant, isEn,
             </div>
             <div class="op-print-reg-col op-print-reg-right">
                 <strong>${isEn ? "Assigned Specialist Consultant (WhatsApp Direct):" : "Consultor Especialista del Proyecto (Contacto Directo):"}</strong><br>
-                <span>• <strong>${consultant.name}:</strong> ${consultant.phoneDisplay || consultant.phone}</span><br>
+                <span>• <strong>${consultant.name}:</strong> ${consultant.phoneDisplay || consultant.phone} | ${consultant.internalEmail || consultant.email}</span><br>
                 <span>${isEn ? consultant.role_en : consultant.role_es}</span>
             </div>
         </div>
@@ -544,7 +546,7 @@ function openSelectedProjectsExecutiveSummaryPrint(event, autoPrint) {
                         </tr>
                         <tr>
                             <th>${isEn ? "Assigned Specialist Consultant" : "Consultor Especialista Asignado"}</th>
-                            <td><strong>${consultant.name}</strong> — WhatsApp Directo: <strong>${consultant.phoneDisplay}</strong></td>
+                            <td><strong>${consultant.name}</strong> — WhatsApp Directo: <strong>${consultant.phoneDisplay}</strong> | ${isEn ? "Email" : "Correo"}: <strong>${consultant.email}</strong></td>
                         </tr>
                     </tbody>
                 </table>
@@ -685,7 +687,7 @@ function openSelectedProjectsExecutiveSummaryPrint(event, autoPrint) {
             </div>
             <div class="op-print-reg-col op-print-reg-right">
                 <strong>${isEn ? "Official Specialists (WhatsApp Direct):" : "Consultores Especialistas Oficiales (WhatsApp Directo):"}</strong><br>
-                <span>• <strong>${reg.consultants.javier.name}:</strong> ${reg.consultants.javier.phoneDisplay} | • <strong>${reg.consultants.daniel.name}:</strong> ${reg.consultants.daniel.phoneDisplay}</span>
+                <span>• <strong>${reg.consultants.javier.name}:</strong> ${reg.consultants.javier.phoneDisplay} · ${reg.consultants.javier.email} | • <strong>${reg.consultants.daniel.name}:</strong> ${reg.consultants.daniel.phoneDisplay} · ${reg.consultants.daniel.email}</span>
             </div>
         </div>
 
