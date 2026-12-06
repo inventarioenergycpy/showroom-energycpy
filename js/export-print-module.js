@@ -31,7 +31,7 @@ const ENERGY_CPY_EXPORT_REGISTRY = {
         legalScope_es: "Estructuración de Proyectos de Inversión, Ingeniería Financiera (RIGI / MATER) y M&A de Activos Reales",
         legalScope_en: "Investment Project Structuring, Financial Engineering (RIGI / MATER) & Real Asset M&A",
         country: "República Argentina | Cono Sur Latinoamericano",
-        showroomUrl: "https://inventarioenergycpy.github.io/showroom-energycpy/",
+        showroomUrl: "https://energycpy.com/",
         turnkeyRigiUrl: "https://inventarioenergycpy.github.io/hub-renovable-rigi-llave-en-mano/",
         regulatoryFramework_es: "Ley N.° 27.742 (RIGI — 30 años estabilidad fiscal/cambiaria) | Ley N.° 27.191 (MATER) | Res. SE 67/2025, 50/2026 y 155/2026 | Ley N.° 24.196 (Inversiones Mineras)",
         regulatoryFramework_en: "Federal Law 27,742 (RIGI — 30-year tax/FX stability) | Law 27,191 (MATER) | SE Res. 67/2025, 50/2026 & 155/2026 | Mining Law 24,196"

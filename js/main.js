@@ -14,7 +14,7 @@ const CONSULTANTS = {
         phone: "+54 9 351 2064791",
         phoneClean: "5493512064791",
         whatsappLink: "https://wa.me/5493512064791",
-        internalEmail: "areasostenible.consultorespyme@gmail.com"
+        internalEmail: "jidiaz@energycpy.com"
     },
     daniel: {
         id: "daniel",
@@ -26,12 +26,14 @@ const CONSULTANTS = {
         phone: "+54 9 2974 23-3028",
         phoneClean: "5492974233028",
         whatsappLink: "https://wa.me/5492974233028",
-        internalEmail: "gonzalezmarcelo2105ypf@gmail.com"
+        internalEmail: "dgonzalez@energycpy.com"
     }
 };
 
 // Authorized Consultant Emails for Admin Access
 const AUTHORIZED_ADMIN_EMAILS = [
+    "jidiaz@energycpy.com",
+    "dgonzalez@energycpy.com",
     "areasostenible.consultorespyme@gmail.com",
     "gonzalezmarcelo2105ypf@gmail.com",
     "inventario.energycpy@gmail.com"
@@ -3152,7 +3154,7 @@ const TRANSLATIONS = {
 
         contact_tag: "CANAL EJECUTIVO DIRECTO",
         contact_title: "Consultas Directas con Consultores de Capital",
-        contact_desc: "Comuníquese directamente con nuestros consultores estratégicos vía WhatsApp para solicitar memorandos de entendimiento (MoU), informes de debida diligencia o acordar estructuras conjuntas.",
+        contact_desc: "Comuníquese directamente con nuestros consultores estratégicos vía WhatsApp o correo corporativo para solicitar memorandos de entendimiento (MoU), informes de debida diligencia o acordar estructuras conjuntas.",
         wsp_btn_chat_javier: "Chat en WhatsApp con Javier Diaz",
         wsp_btn_chat_daniel: "Chat en WhatsApp con Daniel Gonzalez",
 
@@ -3182,7 +3184,9 @@ const TRANSLATIONS = {
         success_btn_another: "Enviar Otra Consulta",
 
         footer_rights: "© 2026 Energy CPY — Todos los derechos reservados.",
-        footer_domain: "Desplegado bajo el dominio oficial inventarioenergycpy.github.io",
+        footer_domain: "Desplegado bajo el dominio oficial energycpy.com",
+        strip_mail_label: "Correo Corporativo Consultores",
+        footer_mail_label: "Correo",
 
         modal_tech_sheet: "Ficha Técnica del Proyecto",
         modal_highlights: "Puntos Clave de Inversión",
@@ -3289,7 +3293,7 @@ const TRANSLATIONS = {
 
         contact_tag: "DIRECT EXECUTIVE CHANNEL",
         contact_title: "Direct Inquiries with Capital Consultants",
-        contact_desc: "Connect directly with our strategic consultants via WhatsApp to request Memorandums of Understanding (MoU), due diligence materials or discuss joint venture structures.",
+        contact_desc: "Connect directly with our strategic consultants via WhatsApp or corporate email to request Memorandums of Understanding (MoU), due diligence materials or discuss joint venture structures.",
         wsp_btn_chat_javier: "Chat on WhatsApp with Javier Diaz",
         wsp_btn_chat_daniel: "Chat on WhatsApp with Daniel Gonzalez",
 
@@ -3319,7 +3323,9 @@ const TRANSLATIONS = {
         success_btn_another: "Send Another Inquiry",
 
         footer_rights: "© 2026 Energy CPY — All rights reserved.",
-        footer_domain: "Deployed under the official domain inventarioenergycpy.github.io",
+        footer_domain: "Deployed under the official domain energycpy.com",
+        strip_mail_label: "Consultants Corporate Email",
+        footer_mail_label: "Email",
 
         modal_tech_sheet: "Project Technical Sheet",
         modal_highlights: "Key Investment Highlights",
@@ -3889,7 +3895,7 @@ ACLARACIONES DEL SISTEMA Y ENRUTAMIENTO INSTITUCIONAL:
 • Casilla del Consultor Asignado: ${consultant.internalEmail}
 • Teléfono de Contacto del Consultor: ${consultant.phone}
 • Estado Inicial de la Solicitud: Pendiente
-• Canal de Ingreso: Showroom Oficial de Inversiones Energy CPY (inventarioenergycpy.github.io/showroom-energycpy/)
+• Canal de Ingreso: Showroom Oficial de Inversiones Energy CPY (energycpy.com)
 • Casilla Emisora Central: inventario.energycpy@gmail.com
 • Copia Central (CC): inventario.energycpy@gmail.com, energycpy@gmail.com
 • Aviso de Confidencialidad: Esta consulta contiene información comercial confidencial destinada exclusivamente al equipo de consultores de Energy CPY.

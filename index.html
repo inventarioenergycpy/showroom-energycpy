@@ -27,26 +27,11 @@
     <!-- Header / Navigation Bar -->
     <header class="navbar" id="navbar">
         <div class="container nav-container">
-            <a href="#" class="brand-logo">
-                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="20" cy="20" r="18" stroke="url(#logo_grad)" stroke-width="2.5" fill="rgba(18,26,43,0.8)"/>
-                    <path d="M22 6L11 22H20L18 34L29 18H20L22 6Z" fill="url(#bolt_grad)" filter="drop-shadow(0px 0px 6px rgba(245, 208, 97, 0.8))"/>
-                    <defs>
-                        <linearGradient id="logo_grad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
-                            <stop stop-color="#38bdf8"/>
-                            <stop offset="0.5" stop-color="#e2b714"/>
-                            <stop offset="1" stop-color="#34d399"/>
-                        </linearGradient>
-                        <linearGradient id="bolt_grad" x1="11" y1="6" x2="29" y2="34" gradientUnits="userSpaceOnUse">
-                            <stop stop-color="#fff5c0"/>
-                            <stop offset="0.5" stop-color="#f5d061"/>
-                            <stop offset="1" stop-color="#e2b714"/>
-                        </linearGradient>
-                    </defs>
-                </svg>
+            <a href="#" class="brand-logo" aria-label="Energy CPY · Área desarrollo sostenible">
+                <img src="assets/images/logo-energy-cpy-icono.png" class="logo-icon" width="125" height="128" alt="" aria-hidden="true">
                 <div class="brand-text">
                     <span class="brand-title">ENERGY <span class="accent">CPY</span></span>
-                    <span class="brand-sub" data-i18n="brand_sub">INVESTMENT SHOWROOM</span>
+                    <span class="brand-sub">Área desarrollo <span class="accent">sostenible</span></span>
                 </div>
             </a>
             
@@ -70,7 +55,7 @@
                 </div>
 
                 <!-- Consultant Admin Trigger Button -->
-                <button type="button" class="btn-nav-admin" onclick="openAdminAuthModal()" title="Acceso Consultores (Javier Diaz / Daniel Gonzalez)">
+                <button type="button" class="btn-nav-admin" onclick="openAdminAuthModal()" title="Acceso Consultores (Javier Diaz / Daniel Gonzalez)" aria-label="Gestión: acceso consultores">
                     <i class="fa-solid fa-lock"></i> <span data-i18n="nav_admin">Gestión</span>
                 </button>
 
@@ -109,7 +94,7 @@
                 </a>
             </div>
 
-            <!-- Consultant WhatsApp Direct Strip (Zero Email Exposure) -->
+            <!-- Consultant Direct Strip: WhatsApp + correo corporativo @energycpy.com (autorizado 2026-12-05) -->
             <div class="hero-contact-strip">
                 <div class="contact-strip-item">
                     <i class="fa-solid fa-user-tie icon-gold"></i>
@@ -130,6 +115,22 @@
                             <span class="sub-sep">|</span>
                             <a href="https://wa.me/5492974233028" target="_blank" rel="noopener" class="strip-value strip-link">
                                 <strong>D. Gonzalez:</strong> +54 9 2974 23-3028
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-strip-divider"></div>
+                <div class="contact-strip-item">
+                    <i class="fa-solid fa-envelope icon-cyan"></i>
+                    <div>
+                        <span class="strip-label" data-i18n="strip_mail_label">Correo Corporativo Consultores</span>
+                        <div class="strip-numbers">
+                            <a href="mailto:jidiaz@energycpy.com" class="strip-value strip-link">
+                                <strong>J. Diaz:</strong> jidiaz@energycpy.com
+                            </a>
+                            <span class="sub-sep">|</span>
+                            <a href="mailto:dgonzalez@energycpy.com" class="strip-value strip-link">
+                                <strong>D. Gonzalez:</strong> dgonzalez@energycpy.com
                             </a>
                         </div>
                     </div>
@@ -290,12 +291,12 @@
         <div class="container">
             <div class="contact-card-wrapper">
                 
-                <!-- Left Info Box: WhatsApp Only -->
+                <!-- Left Info Box: WhatsApp + correo corporativo -->
                 <div class="contact-info-panel">
                     <span class="gold-badge" data-i18n="contact_tag">CANAL EJECUTIVO DIRECTO</span>
                     <h2 data-i18n="contact_title">Consultas Directas con Consultores de Capital</h2>
                     <p class="contact-intro" data-i18n="contact_desc">
-                        Comuníquese directamente con nuestros consultores estratégicos vía WhatsApp para solicitar memorandos de entendimiento (MoU), informes de debida diligencia o acordar estructuras conjuntas.
+                        Comuníquese directamente con nuestros consultores estratégicos vía WhatsApp o correo corporativo para solicitar memorandos de entendimiento (MoU), informes de debida diligencia o acordar estructuras conjuntas.
                     </p>
 
                     <div class="consultants-stack">
@@ -310,6 +311,10 @@
                                 <div class="contact-phone-row">
                                     <i class="fa-brands fa-whatsapp icon-green"></i>
                                     <a href="https://wa.me/5493512064791" target="_blank" rel="noopener" class="phone-link">+54 9 351 2064791</a>
+                                </div>
+                                <div class="contact-phone-row">
+                                    <i class="fa-solid fa-envelope icon-cyan"></i>
+                                    <a href="mailto:jidiaz@energycpy.com" class="phone-link mail-link">jidiaz@<wbr>energycpy.com</a>
                                 </div>
                                 <a href="https://wa.me/5493512064791?text=Hola%20Javier%2C%20quisiera%20solicitar%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20proyectos%20de%20Energy%20CPY" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm mt-2">
                                     <i class="fa-brands fa-whatsapp"></i> <span data-i18n="wsp_btn_chat_javier">Chat en WhatsApp con Javier Diaz</span>
@@ -328,6 +333,10 @@
                                 <div class="contact-phone-row">
                                     <i class="fa-brands fa-whatsapp icon-green"></i>
                                     <a href="https://wa.me/5492974233028" target="_blank" rel="noopener" class="phone-link">+54 9 2974 23-3028</a>
+                                </div>
+                                <div class="contact-phone-row">
+                                    <i class="fa-solid fa-envelope icon-cyan"></i>
+                                    <a href="mailto:dgonzalez@energycpy.com" class="phone-link mail-link">dgonzalez@<wbr>energycpy.com</a>
                                 </div>
                                 <a href="https://wa.me/5492974233028?text=Hola%20Daniel%2C%20quisiera%20solicitar%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20proyectos%20de%20Energy%20CPY" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm mt-2">
                                     <i class="fa-brands fa-whatsapp"></i> <span data-i18n="wsp_btn_chat_daniel">Chat en WhatsApp con Daniel Gonzalez</span>
@@ -435,18 +444,26 @@
     <footer class="footer">
         <div class="container footer-content">
             <div class="footer-brand">
-                <a href="#" class="brand-logo">
-                    <span class="brand-title">ENERGY <span class="accent">CPY</span></span>
+                <a href="#" class="brand-logo" aria-label="Energy CPY · Área desarrollo sostenible">
+                    <img src="assets/images/logo-energy-cpy-icono.png" class="logo-icon" width="125" height="128" alt="" aria-hidden="true" loading="lazy">
+                    <div class="brand-text">
+                        <span class="brand-title">ENERGY <span class="accent">CPY</span></span>
+                        <span class="brand-sub">Área desarrollo <span class="accent">sostenible</span></span>
+                    </div>
                 </a>
                 <p data-i18n="brand_sub">INVESTMENT SHOWROOM</p>
             </div>
             
             <div class="footer-meta">
                 <p data-i18n="footer_rights">© 2026 Energy CPY — Todos los derechos reservados.</p>
-                <p data-i18n="footer_domain">Desplegado bajo el dominio oficial inventarioenergycpy.github.io</p>
+                <p data-i18n="footer_domain">Desplegado bajo el dominio oficial energycpy.com</p>
                 <p>
                     WhatsApp: <strong>Javier Ignacio Diaz</strong> (<a href="https://wa.me/5493512064791" target="_blank" class="text-gold">+54 9 351 2064791</a>) | 
                     <strong>Daniel Gonzalez</strong> (<a href="https://wa.me/5492974233028" target="_blank" class="text-gold">+54 9 2974 23-3028</a>)
+                </p>
+                <p>
+                    <span data-i18n="footer_mail_label">Correo</span>: <strong>Javier Ignacio Diaz</strong> (<a href="mailto:jidiaz@energycpy.com" class="text-cyan">jidiaz@energycpy.com</a>) | 
+                    <strong>Daniel Gonzalez</strong> (<a href="mailto:dgonzalez@energycpy.com" class="text-cyan">dgonzalez@energycpy.com</a>)
                 </p>
             </div>
         </div>
@@ -534,6 +551,10 @@
                             <a href="#" id="modalWspGonzalez" target="_blank" rel="noopener" class="btn btn-whatsapp">
                                 <i class="fa-brands fa-whatsapp"></i> <span data-i18n="modal_wsp_daniel">WhatsApp Daniel Gonzalez</span>
                             </a>
+                        </div>
+                        <div class="modal-mail-row">
+                            <a href="mailto:jidiaz@energycpy.com" class="mail-link"><i class="fa-solid fa-envelope"></i> jidiaz@energycpy.com</a>
+                            <a href="mailto:dgonzalez@energycpy.com" class="mail-link"><i class="fa-solid fa-envelope"></i> dgonzalez@energycpy.com</a>
                         </div>
                     </div>
                 </div>
